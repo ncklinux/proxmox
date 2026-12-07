@@ -419,7 +419,7 @@ Proxmox Virtual Environment (PVE) offers multiple interfaces for management and 
 
 ## License
 
-MIT
+MIT - See the [LICENSE](https://github.com/ncklinux/proxmox/blob/main/LICENSE) file in this project for details.
 
 ## Disclaimer
 
